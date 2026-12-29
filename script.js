@@ -8,12 +8,10 @@ const menuToggle = document.querySelector("[data-menu-toggle]");
 const nav = document.querySelector("[data-nav]");
 const revealItems = document.querySelectorAll(".reveal");
 const filterButtons = document.querySelectorAll("[data-filter]");
-const serviceFilterLinks = document.querySelectorAll("[data-service-filter]");
+const projectSelect = document.querySelector("[data-project-select]");
+const projectGrid = document.querySelector(".project-grid");
 const projectCards = document.querySelectorAll("[data-category]");
-const featuredProjects = document.querySelector("[data-featured-projects]");
-const projectGridKicker = document.querySelector("[data-project-grid-kicker]");
-const projectGridTitle = document.querySelector("[data-project-grid-title]");
-const projectGridSummary = document.querySelector("[data-project-grid-summary]");
+const projectCount = document.querySelector("[data-project-count]");
 const compareWidgets = document.querySelectorAll("[data-compare]");
 const quoteForm = document.querySelector("[data-quote-form]");
 const quoteSection = quoteForm?.closest("section");
@@ -95,68 +93,53 @@ if ("IntersectionObserver" in window) {
 }
 
 const setProjectFilter = (filter) => {
+  projectSelect.value = filter;
   filterButtons.forEach((button) => {
-    const isSelected = button.dataset.filter === filter;
-    button.classList.toggle("is-active", isSelected);
-    button.setAttribute("aria-pressed", String(isSelected));
+    button.setAttribute("aria-pressed", String(button.dataset.filter === filter));
   });
 
   projectCards.forEach((card) => {
-    const categories = card.dataset.category.split(/\s+/);
-    const shouldShow = filter === "all" || categories.includes(filter);
-    card.classList.toggle("is-filtered-out", !shouldShow);
-    card.hidden = !shouldShow;
+    card.hidden = filter !== "all" && !card.dataset.category.split(/\s+/).includes(filter);
+    card.classList.remove("is-solo");
   });
-
-  if (featuredProjects) {
-    const hasVisibleFeaturedProject = [...featuredProjects.querySelectorAll("[data-category]")].some(
-      (project) => !project.hidden
-    );
-    featuredProjects.hidden = !hasVisibleFeaturedProject;
-  }
-
-  const selectedButton = [...filterButtons].find((button) => button.dataset.filter === filter);
-  const selectedLabel = selectedButton?.textContent.trim() || "Projects";
-  if (projectGridKicker && projectGridTitle && projectGridSummary) {
-    const showingAll = filter === "all";
-    const visibleCount = [...projectCards].filter((card) => !card.hidden).length;
-    projectGridKicker.textContent = showingAll ? "More project work" : "Filtered by service";
-    projectGridTitle.textContent = showingAll ? "Find a project like yours." : `${selectedLabel} work.`;
-    projectGridSummary.textContent = showingAll
-      ? "Choose a service above to narrow the gallery."
-      : `${visibleCount} ${visibleCount === 1 ? "project" : "projects"} shown.`;
-  }
+  const visible = [...projectCards].filter((card) => !card.hidden);
+  if (visible.length === 1) visible[0].classList.add("is-solo");
+  const tiles = visible.filter((card) => !card.matches(".project-feature, .project-sequence"));
+  projectGrid.classList.toggle("is-paired", tiles.length === 2);
+  const total = visible.reduce((sum, card) => sum + card.querySelectorAll("img").length, 0);
+  projectCount.textContent = `${total} ${total === 1 ? "photo" : "photos"}`;
 };
 
-const requestedFilter = new URLSearchParams(window.location.search).get("filter");
-if (requestedFilter && [...filterButtons].some((button) => button.dataset.filter === requestedFilter)) {
-  setProjectFilter(requestedFilter);
-}
-
-filterButtons.forEach((button) => {
-  button.addEventListener("click", () => {
-    const filter = button.dataset.filter;
+if (projectSelect) {
+  const chooseFilter = (filter) => {
     setProjectFilter(filter);
     const nextUrl = new URL(window.location.href);
     if (filter === "all") nextUrl.searchParams.delete("filter");
     else nextUrl.searchParams.set("filter", filter);
     window.history.replaceState({}, "", nextUrl);
+  };
+  filterButtons.forEach((button) => {
+    const id = button.dataset.filter;
+    projectSelect.add(new Option(id === "all" ? "All services" : button.textContent, id));
+    button.addEventListener("click", () => chooseFilter(id));
   });
-});
-
-serviceFilterLinks.forEach((link) => {
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    setProjectFilter(link.dataset.serviceFilter);
-    document.querySelector("#projects")?.scrollIntoView({ behavior: "smooth" });
-  });
-});
+  projectSelect.addEventListener("change", () => chooseFilter(projectSelect.value));
+  const requested = new URLSearchParams(window.location.search).get("filter");
+  setProjectFilter([...filterButtons].some((button) => button.dataset.filter === requested) ? requested : "all");
+}
 
 compareWidgets.forEach((widget) => {
   const range = widget.querySelector("[data-compare-range]");
-  range?.addEventListener("input", (event) => {
-    widget.style.setProperty("--compare-position", `${event.target.value}%`);
-  });
+  const updateComparison = () => {
+    const before = range.valueAsNumber;
+    widget.style.setProperty("--compare-position", `${before}%`);
+    range.setAttribute("aria-valuetext", `${before}% before, ${100 - before}% after`);
+    const margin = widget.clientWidth < 480 ? 30 : 19;
+    widget.querySelector(".compare-label-before").hidden = before < margin;
+    widget.querySelector(".compare-label-after").hidden = before > 100 - margin;
+  };
+  range.addEventListener("input", updateComparison);
+  updateComparison();
 });
 
 const cropPreviewParams = new URLSearchParams(window.location.search);

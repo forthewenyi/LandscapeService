@@ -10,14 +10,16 @@
     <meta name="theme-color" content="#123b31" />
     <title>Austin Landscaping &amp; Tree Care | Gonzalo Landscape and Tree Care</title>
     <link rel="canonical" href="https://gonzalolandscape.com/" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123b31'/%3E%3Cpath d='M18 42C18 25 30 13 48 14C47 32 35 44 18 42Z' fill='%23e6d9c1'/%3E%3Cpath d='M19 43C28 34 35 27 47 16' stroke='%23c4512f' stroke-width='4'/%3E%3C/svg%3E" />
+    <link rel="icon" href="favicon.ico?v=oak" sizes="32x32" />
+    <link rel="icon" href="assets/gonzalo-oak-icon.png" type="image/png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="assets/gonzalo-oak-touch.png" sizes="180x180" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20260818-16" />
+    <link rel="stylesheet" href="styles.css?v=20261229-4" />
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -52,11 +54,11 @@
     <main id="main-content">
       <section class="hero" aria-labelledby="hero-title" data-contact-trigger>
         <div class="hero-copy reveal">
-          <p class="kicker">Family-run · 30 years hands-on · Austin + Central Texas</p>
-          <h1 class="display-type" id="hero-title">Practical landscaping and tree care.<br />A clean finish.</h1>
+          <p class="kicker">30 years of experience · Austin + Central Texas</p>
+          <h1 class="display-type" id="hero-title">Family-run landscaping and tree care.<br /> We clean up, too.</h1>
           <div class="hero-intro">
             <p>
-              From tree work to patios and planting, we give a clear quote and leave the site clean.
+              From tree trimming to new patios, we’ll come by and give you a clear quote.
             </p>
             <div class="hero-contact">
               <a class="button button-accent" href="#quote">Get a quote</a>
@@ -66,17 +68,17 @@
         </div>
 
         <div class="hero-comparison reveal">
-          <div class="compare photo-frame" data-compare style="--compare-position: 50%">
-            <img class="compare-before" src="assets/landscaping-before-optimized.jpg" alt="Illustrative front yard before cleanup, garden-bed edging, and planting" width="1536" height="1024" fetchpriority="high" decoding="async" />
+          <div class="compare photo-frame" data-compare style="--compare-position: 45%">
+            <img class="compare-before" src="assets/hero-gravel-path-before.jpg" alt="A muddy side yard with puddles, weeds and a bare tree beside the fence" width="1536" height="1024" fetchpriority="high" decoding="async" />
             <div class="compare-after" data-compare-after>
-              <img src="assets/landscaping-after-optimized.jpg" alt="Illustrative view of the same front yard after cleanup, garden-bed edging, planting, and fresh mulch" width="1536" height="1024" decoding="async" />
+              <img src="assets/hero-gravel-path-after.jpg" alt="A curved gravel path leads between planted beds to a small stone patio with two chairs" width="1536" height="1024" fetchpriority="high" decoding="async" />
             </div>
             <span class="compare-label compare-label-before display-type">Before</span>
             <span class="compare-label compare-label-after display-type">After</span>
             <span class="compare-divider" aria-hidden="true"></span>
-            <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Reveal the front-yard before and after comparison" data-compare-range />
+            <input class="compare-range" type="range" min="0" max="100" value="45" aria-label="Compare the muddy side yard and finished gravel path" aria-describedby="hero-comparison-note" data-compare-range />
           </div>
-          <p>Illustrative transformation · Drag to compare before and after.</p>
+          <p id="hero-comparison-note">AI-generated example · Drag to compare before and after.</p>
         </div>
       </section>
 
@@ -281,15 +283,15 @@
         <ol class="process-list">
           <li class="reveal">
             <span class="display-type">01</span>
-            <div><h3 class="display-type">Send photos</h3><p>Show us the property and what needs work.</p></div>
+            <div><h3 class="display-type">Tell us what you have in mind.</h3><p>Text us a few photos and tell us what you’d like to change.</p></div>
           </li>
           <li class="reveal">
             <span class="display-type">02</span>
-            <div><h3 class="display-type">Review the quote</h3><p>We confirm the scope, materials, access, and price.</p></div>
+            <div><h3 class="display-type">Walk the yard with us.</h3><p>We’ll come by, look things over with you and give you a quote.</p></div>
           </li>
           <li class="reveal">
             <span class="display-type">03</span>
-            <div><h3 class="display-type">Schedule the work</h3><p>We complete the job and leave the site clean.</p></div>
+            <div><h3 class="display-type">Leave the rest to us.</h3><p>Once you approve, we’ll schedule the work and clean up before we leave.</p></div>
           </li>
         </ol>
       </section>
@@ -303,8 +305,10 @@
         </div>
 
         <form class="quote-form reveal" data-quote-form novalidate>
-          <label>Name<input name="name" type="text" autocomplete="name" required /></label>
-          <label>Property ZIP or address<input name="location" type="text" autocomplete="street-address" required /></label>
+          <div class="quote-fields">
+            <div><label>Name<input name="name" type="text" autocomplete="name" required /></label></div>
+            <div><label>Property ZIP or address<input name="location" type="text" autocomplete="street-address" required /></label></div>
+          </div>
           <fieldset class="service-options" aria-describedby="service-options-help">
             <legend>Services needed</legend>
             <p id="service-options-help">Choose at least one.</p>
@@ -320,9 +324,9 @@
               <label class="service-option"><input name="service" type="checkbox" value="other" /><span>Other / not sure</span></label>
             </div>
           </fieldset>
-          <label><span>Anything else? <span class="optional-label">Optional</span></span><textarea name="details" rows="4" placeholder="What would you like us to look at?"></textarea></label>
-          <button class="button button-primary" type="submit">Open my prepared text</button>
-          <p class="form-note">Nothing sends until you tap Send.</p>
+          <label><span>Anything else? <span class="optional-label">Optional</span></span><textarea name="details" rows="3" placeholder="What would you like us to look at?"></textarea></label>
+          <button class="button button-primary" type="submit" aria-describedby="text-instructions">Send text</button>
+          <p class="form-note" id="text-instructions">If prompted, allow Messages to open. Attach your photos, then tap Send.</p>
           <p class="form-status" data-form-status role="status" aria-live="polite"></p>
         </form>
       </section>
@@ -344,6 +348,6 @@
       <a class="mobile-contact-secondary display-type" href="tel:+15127920697">Call</a>
     </nav>
 
-    <script src="script.js?v=20260818-9"></script>
+    <script src="script.js?v=20261229-2"></script>
   </body>
 </html>

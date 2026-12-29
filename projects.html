@@ -7,11 +7,13 @@
     <meta name="theme-color" content="#123b31" />
     <title>Projects | Gonzalo Landscape and Tree Care</title>
     <link rel="canonical" href="https://gonzalolandscape.com/projects" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123b31'/%3E%3Cpath d='M18 42C18 25 30 13 48 14C47 32 35 44 18 42Z' fill='%23e6d9c1'/%3E%3Cpath d='M19 43C28 34 35 27 47 16' stroke='%23c4512f' stroke-width='4'/%3E%3C/svg%3E" />
+    <link rel="icon" href="favicon.ico?v=oak" sizes="32x32" />
+    <link rel="icon" href="assets/gonzalo-oak-icon.png" type="image/png" sizes="48x48" />
+    <link rel="apple-touch-icon" href="assets/gonzalo-oak-touch.png" sizes="180x180" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=20260818-16" />
+    <link rel="stylesheet" href="styles.css?v=20261229-4" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -34,86 +36,141 @@
 
     <main id="main-content">
       <section class="projects page-projects section-pad" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading reveal" data-contact-trigger>
-          <p class="kicker">Project gallery</p>
-          <h1 class="display-type" id="projects-title">Real yards.<br />Clear results.</h1>
-          <p>Landscape and tree work across Austin, Georgetown, Johnson City, and nearby Central Texas communities.</p>
-        </div>
-
-        <div class="project-filters" role="group" aria-label="Filter landscaping projects">
-          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter-button" type="button" data-filter="tree-service" aria-pressed="false">Tree Service</button>
-          <button class="filter-button" type="button" data-filter="hardscapes" aria-pressed="false">Hardscapes</button>
-          <button class="filter-button" type="button" data-filter="patios" aria-pressed="false">Patios</button>
-          <button class="filter-button" type="button" data-filter="fences" aria-pressed="false">Fences</button>
-          <button class="filter-button" type="button" data-filter="gardens" aria-pressed="false">Gardens</button>
-          <button class="filter-button" type="button" data-filter="yard-cleanup" aria-pressed="false">Yard Cleanup</button>
-        </div>
-
-        <section class="featured-projects" aria-labelledby="featured-projects-title" data-featured-projects>
-          <div class="featured-projects-heading reveal">
-            <p class="kicker">Before + after</p>
-            <h2 class="display-type" id="featured-projects-title">See what changed.</h2>
-            <p>Before-and-after work from real Central Texas properties.</p>
+        <div class="projects-heading" data-contact-trigger>
+          <div>
+            <p class="kicker">Project gallery</p>
+            <h1 class="display-type" id="projects-title">Real yards. Clear results.</h1>
           </div>
+          <p>Our work in Austin, Georgetown, Johnson City and across Central Texas.</p>
+        </div>
 
-          <article class="featured-project featured-project-wide reveal" data-category="hardscapes yard-cleanup">
-            <div class="compare photo-frame" data-compare style="--compare-position: 50%">
-              <img loading="lazy" decoding="async" class="compare-before" src="assets/projects/side-yard-overgrowth-before.jpg" alt="Overgrown side yard before cleanup and path construction" />
-              <div class="compare-after"><img loading="lazy" decoding="async" src="assets/projects/side-yard-gravel-path-after.jpg" alt="The same side yard after clearing, grading, edging, and gravel-path installation" /></div>
-              <span class="compare-label compare-label-before display-type">Before</span><span class="compare-label compare-label-after display-type">After</span><span class="compare-divider" aria-hidden="true"></span><input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Reveal the side-yard path before and after" data-compare-range />
+        <div class="project-toolbar">
+          <select class="project-select" aria-label="Filter projects by service" data-project-select></select>
+          <div class="project-filters" role="group" aria-label="Filter landscaping projects">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-button" type="button" data-filter="tree-service" aria-pressed="false">Tree service</button>
+            <button class="filter-button" type="button" data-filter="hardscapes" aria-pressed="false">Hardscapes</button>
+            <button class="filter-button" type="button" data-filter="patios" aria-pressed="false">Patios</button>
+            <button class="filter-button" type="button" data-filter="fences" aria-pressed="false">Fences</button>
+            <button class="filter-button" type="button" data-filter="gardens" aria-pressed="false">Gardens</button>
+            <button class="filter-button" type="button" data-filter="yard-cleanup" aria-pressed="false">Yard cleanup</button>
+          </div>
+          <p class="project-count" data-project-count role="status"></p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-feature" data-category="hardscapes yard-cleanup">
+            <div class="compare photo-frame" data-compare style="--compare-position: 45%">
+              <img class="compare-before" decoding="async" src="assets/projects/side-yard-overgrowth-before.jpg" alt="Overgrown side yard before cleanup and path construction" />
+              <div class="compare-after"><img decoding="async" src="assets/projects/side-yard-gravel-path-after.jpg" alt="The same side yard after clearing, grading, edging and gravel path installation" /></div>
+              <span class="compare-label compare-label-before display-type">Before</span>
+              <span class="compare-label compare-label-after display-type">After</span>
+              <span class="compare-divider" aria-hidden="true"></span>
+              <input class="compare-range" type="range" min="0" max="100" value="45" aria-label="Compare the side yard before and after the gravel path installation" data-compare-range />
             </div>
-            <div class="featured-project-copy"><p class="project-location">Side-yard access path</p><h3 class="display-type">Overgrowth to compacted path</h3><p>Clearing, grading, a compacted gravel walkway, stone edging, and fresh mulch.</p></div>
+            <div class="project-meta">
+              <h2 class="display-type">A gravel path through the side yard</h2>
+              <p>We cleared the overgrowth, graded the ground and laid a gravel path with stone edging and fresh mulch.</p>
+              <p class="compare-tip">Drag the slider to compare before and after.</p>
+            </div>
           </article>
 
-          <div class="featured-project-pair">
-            <article class="featured-project reveal" data-category="gardens yard-cleanup"><div class="before-after-images"><figure><img loading="lazy" decoding="async" src="assets/projects/front-garden-overgrown-before.jpg" alt="Overgrown front planting bed before garden cleanup" /><figcaption class="display-type">Before</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/front-garden-fresh-mulch-after.jpg" alt="Front planting bed after cleanup, pruning, edging, and mulch" /><figcaption class="display-type">After</figcaption></figure></div><div class="featured-project-copy"><p class="project-location">Garden cleanup + mulch</p><h3 class="display-type">Front garden reset</h3><p>Weed removal, selective pruning, bed shaping, edging, and fresh mulch.</p></div></article>
-            <article class="featured-project reveal" data-category="gardens hardscapes yard-cleanup"><div class="before-after-images"><figure><img loading="lazy" decoding="async" src="assets/projects/backyard-bare-ground-before.jpg" alt="Bare backyard before the full landscape installation" /><figcaption class="display-type">Before</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/backyard-landscape-finished-after.jpg" alt="Backyard after paths, stone borders, mulch, planting, and ground-cover installation" /><figcaption class="display-type">After</figcaption></figure></div><div class="featured-project-copy"><p class="project-location">Complete landscape installation</p><h3 class="display-type">Bare yard to finished landscape</h3><p>Grading, paths, stone borders, planting areas, mulch, ground cover, and cleanup.</p></div></article>
-          </div>
-        </section>
-
-        <div class="project-grid-heading reveal" data-project-grid-heading><div><p class="kicker" data-project-grid-kicker>More project work</p><h2 class="display-type" data-project-grid-title>Find a project like yours.</h2></div><p data-project-grid-summary aria-live="polite">Choose a service above to narrow the gallery.</p></div>
-        <div class="project-grid" data-project-grid>
-          <article class="project-card project-story-card reveal" data-category="tree-service yard-cleanup">
-            <div class="before-after-images project-story-pair"><figure><img loading="lazy" decoding="async" src="assets/projects/residential-hazardous-limb-removal-before.jpg" alt="Large residential tree before hazardous dead and declining limbs were removed near the home" /><figcaption class="display-type">Before</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-hazardous-limb-removal-progress.jpg" alt="Residential tree during safety pruning with rigging ropes and removed branches loaded for haul-off" /><figcaption class="display-type">Cleanup</figcaption></figure></div>
-            <div class="project-meta"><span class="project-index display-type">01</span><div><h2 class="display-type">Hazardous limb removal</h2><p class="project-location">Central Texas · Residential</p><p>Dead and declining sections were removed from the canopy near the home, then the cut branches were loaded and hauled away.</p></div></div>
-          </article>
-
-          <article class="project-card project-story-card reveal" data-category="tree-service yard-cleanup">
-            <div class="before-after-images project-story-pair"><figure><img loading="lazy" decoding="async" src="assets/projects/residential-tree-canopy-before.jpg" alt="Large residential front-yard tree before canopy trimming" /><figcaption class="display-type">Before</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-tree-canopy-after.jpg" alt="Residential front-yard tree after canopy trimming and debris cleanup" /><figcaption class="display-type">After</figcaption></figure></div>
-            <div class="project-meta"><span class="project-index display-type">02</span><div><h2 class="display-type">Tree-canopy trimming</h2><p class="project-location">Central Texas · Residential</p><p>Canopy trimming around the home, followed by branch cleanup and debris haul-away.</p></div></div>
-          </article>
-
-          <article class="project-card project-story-card reveal" data-category="tree-service">
-            <div class="before-after-images project-story-pair">
+          <article class="project-card" data-category="tree-service">
+            <div class="photo-frame service-before-after-grid">
               <figure><img loading="lazy" decoding="async" src="assets/projects/palm-fronds-before.jpg" alt="Dry brown fronds hanging below the palm’s green crown" /><figcaption class="display-type">Before</figcaption></figure>
               <figure><img loading="lazy" decoding="async" src="assets/projects/palm-fronds-after.jpg" alt="The same palm after trimming, with the trunk visible below the green fronds" /><figcaption class="display-type">After</figcaption></figure>
             </div>
-            <div class="project-meta"><span class="project-index display-type">03</span><div><h2 class="display-type">Palm tree trimming</h2><p class="project-location">Central Texas · Tree service</p><p>We removed the skirt of dry fronds hanging over the porch, leaving the green crown in place.</p></div></div>
+            <div class="project-meta">
+              <h2 class="display-type">Palm trimming</h2>
+              <p>We cut away the dry fronds above the porch and left the green crown intact.</p>
+            </div>
           </article>
 
-          <article class="project-card project-story-card reveal" data-category="gardens hardscapes yard-cleanup">
-            <div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-mulch-after.jpg" alt="Residential front garden after bed shaping, stone edging, and fresh dark mulch" /></div>
-            <div class="project-meta"><span class="project-index display-type">04</span><div><h2 class="display-type">Front garden + drainage refresh</h2><p class="project-location">Central Texas · Residential</p><p>Native planting areas, shaped beds, stone edging, river-rock drainage, pavers, and fresh mulch.</p></div></div>
-            <details class="project-photo-set"><summary>View 4 project photos</summary><div class="project-photo-set-grid"><figure><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-native-plants-before.jpg" alt="Residential front garden before the bed and drainage refresh" /><figcaption>Before · Existing native plants and beds</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-bed-edging-progress.jpg" alt="Crew member shaping a residential front garden bed" /><figcaption>Progress · Bed shaping and cleanup</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-front-yard-pavers-river-rock-progress.jpg" alt="Residential front yard during paver, river-rock drainage, and garden-bed installation" /><figcaption>Progress · Pavers and river-rock drainage</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-mulch-after.jpg" alt="Residential front garden completed with stone edging and fresh mulch" /><figcaption>After · Edged beds and fresh mulch</figcaption></figure></div></details>
+          <article class="project-card" data-category="tree-service yard-cleanup">
+            <div class="photo-frame service-before-after-grid">
+              <figure><img loading="lazy" decoding="async" src="assets/projects/residential-hazardous-limb-removal-before.jpg" alt="Large residential tree before hazardous dead and declining limbs were removed near the home" /><figcaption class="display-type">Before</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="assets/projects/residential-hazardous-limb-removal-progress.jpg" alt="Residential tree during safety pruning with rigging ropes and removed branches loaded for haul-off" /><figcaption class="display-type">Cleanup</figcaption></figure>
+            </div>
+            <div class="project-meta">
+              <h2 class="display-type">Hazardous limb removal</h2>
+              <p>We removed dead limbs near the house and hauled away the cut branches.</p>
+            </div>
           </article>
 
-          <article class="project-card project-story-card reveal" data-category="hardscapes gardens yard-cleanup">
-            <div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-curved-gravel-path-after.jpg" alt="Completed residential backyard gravel path with stone borders and mulched planting beds" /></div>
-            <div class="project-meta"><span class="project-index display-type">05</span><div><h2 class="display-type">Backyard paths + planting beds</h2><p class="project-location">Central Texas · Residential</p><p>Ground clearing, grading, landscape fabric, compacted paths, stone borders, planting beds, mulch, and cleanup.</p></div></div>
-            <details class="project-photo-set"><summary>View 7 project photos</summary><div class="project-photo-set-grid"><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-path-layout-before.jpg" alt="Residential backyard before grading and gravel-path construction" /><figcaption>Before · Path layout</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-grading-progress.jpg" alt="Residential backyard during grading and soil preparation" /><figcaption>Progress · Grading</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-landscape-fabric-progress.jpg" alt="Landscape fabric installed for a residential backyard path" /><figcaption>Progress · Landscape fabric</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-gravel-path-installation-progress.jpg" alt="Gravel staged across landscape fabric during residential path construction" /><figcaption>Progress · Gravel installation</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-path-mulch-progress.jpg" alt="Residential backyard with compacted paths, stone edging, and new mulch in progress" /><figcaption>Progress · Paths and mulch</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-curved-gravel-path-after.jpg" alt="Completed curved gravel path and dark planting beds in a residential backyard" /><figcaption>After · Curved gravel path</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-groundcover-stone-border-after.jpg" alt="Residential backyard after ground-cover installation and stone border construction" /><figcaption>After · Ground cover and borders</figcaption></figure></div></details>
+          <article class="project-card" data-category="tree-service yard-cleanup">
+            <div class="photo-frame service-before-after-grid">
+              <figure><img loading="lazy" decoding="async" src="assets/projects/residential-tree-canopy-before.jpg" alt="Large residential front-yard tree before canopy trimming" /><figcaption class="display-type">Before</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="assets/projects/residential-tree-canopy-after.jpg" alt="Residential front-yard tree after canopy trimming and debris cleanup" /><figcaption class="display-type">After</figcaption></figure>
+            </div>
+            <div class="project-meta">
+              <h2 class="display-type">Canopy trimming</h2>
+              <p>We trimmed the branches around this home and cleared the debris from the lawn.</p>
+            </div>
           </article>
 
-          <article class="project-card project-story-card project-card-portrait reveal" data-category="hardscapes yard-cleanup">
-            <div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/residential-side-yard-path-river-rock-after.jpg" alt="Completed compacted residential side-yard path bordered with river rock" /></div>
-            <div class="project-meta"><span class="project-index display-type">06</span><div><h2 class="display-type">Side-yard access path</h2><p class="project-location">Central Texas · Residential</p><p>A narrow access route cleared and finished with a compacted walkway, river-rock drainage, stone edging, and mulch.</p></div></div>
-            <details class="project-photo-set"><summary>View 3 project photos</summary><div class="project-photo-set-grid"><figure><img loading="lazy" decoding="async" src="assets/projects/residential-side-yard-path-layout-before.jpg" alt="Residential side yard before compacted-path and river-rock installation" /><figcaption>Before · Cleared path layout</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-side-yard-compacted-path-after.jpg" alt="Residential side yard after compacted-path construction and mulching" /><figcaption>After · Compacted path and mulch</figcaption></figure><figure><img loading="lazy" decoding="async" src="assets/projects/residential-side-yard-path-river-rock-after.jpg" alt="Completed residential side-yard path with river-rock drainage on both sides" /><figcaption>After · River-rock drainage</figcaption></figure></div></details>
+          <article class="project-card" data-category="patios hardscapes">
+            <div class="photo-frame project-photo">
+              <img loading="lazy" decoding="async" src="assets/projects/backyard-gravel-fire-pit-patio-after.jpg?v=20260812-2" alt="Finished backyard gravel patio with limestone retaining walls and a central fire pit" />
+            </div>
+            <div class="project-meta">
+              <h2 class="display-type">Fire pit patio</h2>
+              <p>Low limestone walls frame a gravel seating area around a backyard fire pit.</p>
+            </div>
           </article>
 
-          <article class="project-card reveal" data-category="gardens hardscapes"><div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/backyard-lawn-and-beds-progress.jpg" alt="Backyard with shaped planting beds and clean stone transitions during installation" /></div><div class="project-meta"><span class="project-index display-type">07</span><div><h2 class="display-type">Backyard beds + stone transitions</h2><p class="project-location">Central Texas · Residential · In progress</p><p>Shaped planting beds and clean stone transitions before planting and the final bed finish.</p></div></div></article>
-          <article class="project-card reveal" data-category="gardens hardscapes"><div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/front-yard-hardscape-and-beds-progress.jpg" alt="Front-yard installation in progress with a paver landing, stepping stones, river rock, and mulched beds" /></div><div class="project-meta"><span class="project-index display-type">08</span><div><h2 class="display-type">Paver landing + garden path</h2><p class="project-location">Central Texas · Residential · In progress</p><p>A paver landing, stepping-stone paths, river-rock drainage, and refreshed planting beds.</p></div></div></article>
-          <article class="project-card reveal" data-category="patios hardscapes"><div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/backyard-gravel-fire-pit-patio-after.jpg?v=20260812-2" alt="Finished backyard gravel patio with limestone retaining walls and a central fire pit" /></div><div class="project-meta"><span class="project-index display-type">09</span><div><h2 class="display-type">Fire-pit patio</h2><p class="project-location">Central Texas · Residential</p><p>A gravel seating area, limestone retaining walls, central fire pit, and finished borders.</p></div></div></article>
-          <article class="project-card project-card-portrait reveal" data-category="fences"><div class="photo-frame project-photo"><img loading="lazy" decoding="async" src="assets/projects/backyard-horizontal-wood-fence-enclosure-after.jpg?v=20260812-2" alt="New horizontal-board utility enclosure and gate built beside a brick home" /></div><div class="project-meta"><span class="project-index display-type">10</span><div><h2 class="display-type">Custom utility enclosure</h2><p class="project-location">Central Texas · Residential</p><p>Horizontal-board construction, a framed gate, secure hardware, and a clean fit beside the home.</p></div></div></article>
+          <article class="project-card" data-category="fences">
+            <div class="photo-frame project-photo">
+              <img loading="lazy" decoding="async" src="assets/projects/backyard-horizontal-wood-fence-enclosure-after.jpg?v=20260812-2" alt="New horizontal-board utility enclosure and gate built beside a brick home" />
+            </div>
+            <div class="project-meta">
+              <h2 class="display-type">Wood enclosure and gate</h2>
+              <p>We built a horizontal wood screen with a framed gate for easy access beside the house.</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="hardscapes yard-cleanup">
+            <div class="photo-frame service-before-after-grid">
+              <figure><img loading="lazy" decoding="async" src="assets/projects/residential-side-yard-path-layout-before.jpg" alt="Residential side yard before compacted-path and river-rock installation" /><figcaption class="display-type">Layout</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="assets/projects/residential-side-yard-path-river-rock-after.jpg" alt="Completed compacted residential side-yard path bordered with river rock" /><figcaption class="display-type">Finished</figcaption></figure>
+            </div>
+            <div class="project-meta">
+              <h2 class="display-type">Side-yard walkways</h2>
+              <p>From laying out a route in stone to edging a compacted path with river rock.</p>
+            </div>
+          </article>
+
+          <article class="project-card project-sequence" data-category="gardens hardscapes yard-cleanup">
+            <div class="project-meta">
+              <h2 class="display-type">Front garden and drainage</h2>
+              <p>We shaped the beds, set pavers and added river rock for drainage before finishing with fresh mulch.</p>
+            </div>
+            <div class="project-pair">
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-native-plants-before.jpg" alt="Residential front garden before the bed and drainage refresh" /><figcaption class="project-stage display-type">Before</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-mulch-after.jpg" alt="Residential front garden completed with stone edging and fresh mulch" /><figcaption class="project-stage display-type">After</figcaption></figure>
+            </div>
+            <div class="project-progress">
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-front-garden-bed-edging-progress.jpg" alt="Crew member shaping a residential front garden bed" /><figcaption class="project-stage display-type">Shaping the beds</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-front-yard-pavers-river-rock-progress.jpg" alt="Residential front yard during paver, river-rock drainage, and garden-bed installation" /><figcaption class="project-stage display-type">Pavers and river rock</figcaption></figure>
+            </div>
+          </article>
+
+          <article class="project-card project-sequence" data-category="hardscapes gardens yard-cleanup">
+            <div class="project-meta">
+              <h2 class="display-type">Curved backyard paths</h2>
+              <p>We graded the yard and built a gravel path that curves between the lawn and the new planting beds.</p>
+            </div>
+            <div class="project-pair">
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-path-layout-before.jpg" alt="Residential backyard before grading and gravel-path construction" /><figcaption class="project-stage display-type">Before</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-curved-gravel-path-after.jpg" alt="Completed curved gravel path and dark planting beds in a residential backyard" /><figcaption class="project-stage display-type">After</figcaption></figure>
+            </div>
+            <div class="project-progress">
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-grading-progress.jpg" alt="Residential backyard during grading and soil preparation" /><figcaption class="project-stage display-type">Grading</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-landscape-fabric-progress.jpg" alt="Landscape fabric installed for a residential backyard path" /><figcaption class="project-stage display-type">Landscape fabric</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-gravel-path-installation-progress.jpg" alt="Gravel staged across landscape fabric during residential path construction" /><figcaption class="project-stage display-type">Laying gravel</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-path-mulch-progress.jpg" alt="Residential backyard with compacted paths, stone edging, and new mulch in progress" /><figcaption class="project-stage display-type">Mulching</figcaption></figure>
+              <figure class="photo-frame"><img loading="lazy" decoding="async" src="assets/projects/residential-backyard-groundcover-stone-border-after.jpg" alt="Residential backyard after ground-cover installation and stone border construction" /><figcaption class="project-stage display-type">Stone borders</figcaption></figure>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -126,6 +183,6 @@
 
     <footer class="site-footer"><a class="brand display-type" href="index.html">Gonzalo Landscape and Tree Care</a><p>Landscaping and tree care backed by 30 years of hands-on experience. Serving Austin and surrounding Central Texas communities.</p><div class="footer-links"><a href="tel:+15127920697">Call 512 792 0697</a><a href="sms:+15127920697">Text for a quote</a><a href="mailto:gonzalotreeservices@gmail.com">gonzalotreeservices@gmail.com</a><a href="index.html">Home</a></div></footer>
     <nav class="mobile-contact-bar" aria-label="Quick contact" data-mobile-contact-bar><a class="mobile-contact-primary display-type" href="sms:+15127920697">Text photos</a><a class="mobile-contact-secondary display-type" href="tel:+15127920697">Call</a></nav>
-    <script src="script.js?v=20260818-7"></script>
+    <script src="script.js?v=20261229-2"></script>
   </body>
 </html>
