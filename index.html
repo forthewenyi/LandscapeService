@@ -9,20 +9,22 @@
     />
     <meta name="theme-color" content="#123b31" />
     <title>Austin Landscaping &amp; Tree Care | Gonzalo Landscape and Tree Care</title>
+    <link rel="canonical" href="https://gonzalolandscape.com/" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123b31'/%3E%3Cpath d='M18 42C18 25 30 13 48 14C47 32 35 44 18 42Z' fill='%23e6d9c1'/%3E%3Cpath d='M19 43C28 34 35 27 47 16' stroke='%23c4512f' stroke-width='4'/%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20260812-14" />
+    <link rel="stylesheet" href="styles.css?v=20260818-16" />
   </head>
   <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header" data-header>
-      <a class="brand display-type" href="#top" aria-label="Gonzalo Landscape and Tree Care home">
-        <span class="brand-name">Gonzalo Landscape</span><span class="brand-service">and Tree Care</span>
+      <a class="wordmark" href="#top" aria-label="Gonzalo Landscape and Tree Care home">
+        <img src="assets/gonzalo-oak.png" alt="" width="100" height="60" />
+        <span>Gonzalo Landscape and Tree Care<small>Austin</small></span>
       </a>
 
       <button
@@ -43,23 +45,21 @@
       </nav>
 
       <div class="header-actions">
-        <a class="header-phone" href="tel:+15127920697">512 792 0697</a>
-        <a class="button button-accent" href="#quote">Text photos for a quote</a>
+        <a class="button button-accent" href="#quote">Get a quote</a>
       </div>
     </header>
 
     <main id="main-content">
-      <section class="hero" aria-labelledby="hero-title">
+      <section class="hero" aria-labelledby="hero-title" data-contact-trigger>
         <div class="hero-copy reveal">
-          <p class="kicker">30 years of hands-on experience · Austin + surrounding Central Texas communities</p>
-          <h1 class="display-type" id="hero-title">Practical landscaping.<br />Careful work.<br />A clean finish.</h1>
+          <p class="kicker">Family-run · 30 years hands-on · Austin + Central Texas</p>
+          <h1 class="display-type" id="hero-title">Practical landscaping and tree care.<br />A clean finish.</h1>
           <div class="hero-intro">
             <p>
-              The Gonzalo family handles tree work, planting, hardscapes, patios, decks, fences, sprinkler installation, and cleanup—with clear quotes and a clean finish.
+              From tree work to patios and planting, we give a clear quote and leave the site clean.
             </p>
-            <p class="hero-proof">Knowledge passed down from Gonzalo Sr. Thirty years of hands-on landscaping and tree-care experience.</p>
             <div class="hero-contact">
-              <a class="button button-accent" href="#quote">Text photos for a quote</a>
+              <a class="button button-accent" href="#quote">Get a quote</a>
               <a class="button button-outline" href="tel:+15127920697">Call 512 792 0697</a>
             </div>
           </div>
@@ -67,9 +67,9 @@
 
         <div class="hero-comparison reveal">
           <div class="compare photo-frame" data-compare style="--compare-position: 50%">
-            <img class="compare-before" src="assets/landscaping-before.png" alt="Illustrative front yard before cleanup, garden-bed edging, and planting" fetchpriority="high" decoding="async" />
+            <img class="compare-before" src="assets/landscaping-before-optimized.jpg" alt="Illustrative front yard before cleanup, garden-bed edging, and planting" width="1536" height="1024" fetchpriority="high" decoding="async" />
             <div class="compare-after" data-compare-after>
-              <img src="assets/landscaping-after.png" alt="Illustrative view of the same front yard after cleanup, garden-bed edging, planting, and fresh mulch" fetchpriority="high" decoding="async" />
+              <img src="assets/landscaping-after-optimized.jpg" alt="Illustrative view of the same front yard after cleanup, garden-bed edging, planting, and fresh mulch" width="1536" height="1024" decoding="async" />
             </div>
             <span class="compare-label compare-label-before display-type">Before</span>
             <span class="compare-label compare-label-after display-type">After</span>
@@ -90,13 +90,13 @@
         <a class="service-row reveal" href="projects.html?filter=patios" aria-label="View Patio projects">
           <h2 class="display-type">Patios</h2>
         </a>
-        <a class="service-row reveal" href="projects.html?filter=decks" aria-label="View Deck projects">
+        <a class="service-row reveal" href="#decks" aria-label="View Deck services">
           <h2 class="display-type">Decks</h2>
         </a>
         <a class="service-row reveal" href="projects.html?filter=fences" aria-label="View Fence projects">
           <h2 class="display-type">Fences</h2>
         </a>
-        <a class="service-row reveal" href="projects.html?filter=sprinklers" aria-label="View Sprinkler Installation projects">
+        <a class="service-row reveal" href="#sprinklers" aria-label="View Sprinkler Installation services">
           <h2 class="display-type">Sprinkler Installation</h2>
         </a>
         <a class="service-row reveal" href="projects.html?filter=gardens" aria-label="View Garden projects">
@@ -110,206 +110,194 @@
       <section class="service-guide" id="service-guide" aria-label="Detailed landscaping services">
         <article class="service-detail" id="tree-service">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">01</p>
-            <p class="kicker">Safety + property protection</p>
-            <h3 class="display-type">Tree Service</h3>
-            <p>Trim overgrowth, remove unwanted trees, and leave the property clean when the work is complete.</p>
+            <p class="service-detail-number" aria-hidden="true">01</p>
+            <h3 class="display-type">Tree service</h3>
+            <p>We trim overgrown branches, remove unwanted trees and haul away the debris.</p>
             <ul class="service-scope">
               <li>Tree trimming</li>
               <li>Tree removal</li>
-              <li>Limb + tree-debris cleanup</li>
-              <li>Haul-away after every cleanup</li>
+              <li>Limb cleanup</li>
+              <li>Debris haul-away</li>
             </ul>
-            <p class="included-note">Debris haul-away included.</p>
-            <a class="service-project-link" href="#quote">Text photos for a tree-service quote →</a>
+            <a class="service-project-link" href="projects.html?filter=tree-service">View tree projects →</a>
           </div>
-          <div class="service-detail-media service-capability-panel reveal" aria-label="Tree service capabilities">
-            <p class="kicker">Available work</p>
-            <p class="display-type capability-statement">Trim.<br />Remove.<br />Clean.<br />Haul.</p>
-            <span>From the first cut through the final load of debris.</span>
-          </div>
+          <figure class="service-detail-media reveal">
+            <div class="photo-frame service-before-after-grid">
+              <figure><img loading="lazy" decoding="async" src="assets/projects/palm-fronds-before.jpg" alt="Dry brown fronds hanging below the palm’s green crown" /><figcaption class="display-type">Before</figcaption></figure>
+              <figure><img loading="lazy" decoding="async" src="assets/projects/palm-fronds-after.jpg" alt="The same palm after trimming, with the trunk visible below the green fronds" /><figcaption class="display-type">After</figcaption></figure>
+            </div>
+            <figcaption>Dry fronds trimmed from a front-yard palm.</figcaption>
+          </figure>
         </article>
 
         <article class="service-detail service-detail-reverse" id="hardscapes">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">02</p>
-            <p class="kicker">Built for the property</p>
+            <p class="service-detail-number" aria-hidden="true">02</p>
             <h3 class="display-type">Hardscapes</h3>
-            <p>Shape durable paths, borders, and transitions around the property’s grade, drainage, and daily use.</p>
+            <p>We build paths and borders that fit the slope of your yard and give water a way to drain.</p>
             <ul class="service-scope">
-              <li>Masonry garden-bed edging</li>
               <li>Stone borders</li>
-              <li>Gravel + river-rock paths</li>
-              <li>Grading + drainage</li>
+              <li>Masonry edging</li>
+              <li>Gravel and rock paths</li>
+              <li>Grading and drainage</li>
             </ul>
             <a class="service-project-link" href="projects.html?filter=hardscapes">View hardscape projects →</a>
           </div>
           <figure class="service-detail-media reveal">
             <div class="photo-frame"><img src="assets/projects/side-yard-river-rock-path-after.jpg" alt="Completed side-yard river-rock path with defined landscape edging" loading="lazy" decoding="async" /></div>
-            <figcaption>River-rock path + defined edging · Completed project</figcaption>
+            <figcaption>A side path bordered with river rock.</figcaption>
           </figure>
         </article>
 
         <article class="service-detail" id="patios">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">03</p>
-            <p class="kicker">Outdoor living</p>
+            <p class="service-detail-number" aria-hidden="true">03</p>
             <h3 class="display-type">Patios</h3>
-            <p>Turn unused ground into a defined place to gather, sit, and enjoy the yard.</p>
+            <p>We turn unused ground into a place to sit, share a meal or gather around a fire.</p>
             <ul class="service-scope">
               <li>Gravel patios</li>
               <li>Paver patios</li>
               <li>Stone patios</li>
-              <li>Fire-pit seating areas</li>
+              <li>Fire pit seating</li>
             </ul>
             <a class="service-project-link" href="projects.html?filter=patios">View patio projects →</a>
           </div>
           <figure class="service-detail-media reveal">
             <div class="photo-frame"><img src="assets/projects/backyard-gravel-fire-pit-patio-after.jpg?v=20260812-2" alt="Finished gravel fire-pit seating area with limestone retaining walls" loading="lazy" decoding="async" /></div>
-            <figcaption>Gravel seating area + fire pit · Completed backyard</figcaption>
+            <figcaption>A gravel fire pit patio edged in limestone.</figcaption>
           </figure>
         </article>
 
         <article class="service-detail service-detail-reverse" id="decks">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">04</p>
-            <p class="kicker">Outdoor construction</p>
+            <p class="service-detail-number" aria-hidden="true">04</p>
             <h3 class="display-type">Decks</h3>
-            <p>Add usable outdoor structure, repair worn areas, and protect the wood from Central Texas weather.</p>
+            <p>We build new decks and repair, stain and seal older ones to protect the wood.</p>
             <ul class="service-scope">
-              <li>New deck construction</li>
+              <li>New decks</li>
               <li>Deck repairs</li>
-              <li>Deck staining</li>
-              <li>Deck sealing</li>
+              <li>Staining</li>
+              <li>Sealing</li>
             </ul>
-            <a class="service-project-link" href="#quote">Text photos for a deck quote →</a>
+            <a class="service-project-link" href="#quote">Get a deck quote →</a>
           </div>
-          <div class="service-detail-media service-capability-panel reveal" aria-label="Deck services">
-            <p class="kicker">Built + protected</p>
-            <p class="display-type capability-statement">Build.<br />Repair.<br />Stain.<br />Seal.</p>
-            <span>Construction and finishing for lasting outdoor use.</span>
-          </div>
+          <figure class="service-detail-media reveal">
+            <div class="photo-frame service-capability-panel" aria-hidden="true">
+              <p class="display-type capability-statement">Build.<br />Repair.<br />Stain.<br />Seal.</p>
+            </div>
+            <figcaption>Construction and care for wood decks.</figcaption>
+          </figure>
         </article>
 
         <article class="service-detail" id="fences">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">05</p>
-            <p class="kicker">Privacy + boundaries</p>
+            <p class="service-detail-number" aria-hidden="true">05</p>
             <h3 class="display-type">Fences</h3>
-            <p>Create privacy, secure access, and finish the property with new fencing or careful repairs.</p>
+            <p>We repair leaning fences and build new ones with gates where you need them.</p>
             <ul class="service-scope">
-              <li>New fence construction</li>
+              <li>New fences</li>
               <li>Custom gates</li>
               <li>Fence repairs</li>
-              <li>Staining + sealing</li>
+              <li>Staining and sealing</li>
             </ul>
             <a class="service-project-link" href="projects.html?filter=fences">View fence projects →</a>
           </div>
-          <figure class="service-detail-media service-detail-media-portrait reveal">
+          <figure class="service-detail-media reveal">
             <div class="photo-frame"><img src="assets/projects/backyard-horizontal-wood-fence-enclosure-after.jpg?v=20260812-2" alt="Completed horizontal-board utility enclosure with a framed gate" loading="lazy" decoding="async" /></div>
-            <figcaption>Custom utility enclosure + gate · Completed build</figcaption>
+            <figcaption>A custom wood enclosure with a framed gate.</figcaption>
           </figure>
         </article>
 
         <article class="service-detail service-detail-reverse" id="sprinklers">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">06</p>
-            <p class="kicker">Water planning</p>
-            <h3 class="display-type">Sprinkler Installation</h3>
-            <p>Install an in-ground system planned around the lawn, planting beds, and practical watering coverage.</p>
+            <p class="service-detail-number" aria-hidden="true">06</p>
+            <h3 class="display-type">Sprinkler installation</h3>
+            <p>We plan and install new in-ground systems around your lawn and planting beds.</p>
             <ul class="service-scope">
-              <li>New in-ground systems</li>
-              <li>Property-based layout</li>
-              <li>Trenching + installation</li>
-              <li>Coverage planning</li>
+              <li>System layout</li>
+              <li>Water coverage</li>
+              <li>Trenching</li>
+              <li>Installation</li>
             </ul>
-            <a class="service-project-link" href="#quote">Text photos for an installation quote →</a>
+            <a class="service-project-link" href="#quote">Get a sprinkler quote →</a>
           </div>
-          <div class="service-detail-media service-capability-panel reveal" aria-label="In-ground sprinkler installation">
-            <p class="kicker">New systems</p>
-            <p class="display-type capability-statement">Plan.<br />Trench.<br />Install.<br />Water.</p>
-            <span>New in-ground sprinkler installations only.</span>
-          </div>
+          <figure class="service-detail-media reveal">
+            <div class="photo-frame service-capability-panel" aria-hidden="true">
+              <p class="display-type capability-statement">Plan.<br />Trench.<br />Install.<br />Water.</p>
+            </div>
+            <figcaption>New in-ground systems only.</figcaption>
+          </figure>
         </article>
 
         <article class="service-detail" id="gardens">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">07</p>
-            <p class="kicker">Planting knowledge</p>
+            <p class="service-detail-number" aria-hidden="true">07</p>
             <h3 class="display-type">Gardens</h3>
-            <p>Create planting areas suited to Central Texas, from soil preparation and garden-bed construction to native plants, cactus, trees, edging, and mulch.</p>
+            <p>We plant trees and refresh garden beds with native plants suited to Central Texas.</p>
             <ul class="service-scope">
-              <li>Plant + tree installation</li>
-              <li>Native plants + cactus care</li>
               <li>New garden beds</li>
-              <li>Masonry + timber edging</li>
-              <li>Soil preparation + mulch</li>
+              <li>Cactus care</li>
+              <li>Stone or wood edging</li>
+              <li>Soil prep and mulch</li>
             </ul>
             <a class="service-project-link" href="projects.html?filter=gardens">View garden projects →</a>
           </div>
           <figure class="service-detail-media reveal">
-            <div class="photo-frame"><img src="assets/projects/front-garden-fresh-mulch-after.jpg" alt="Front garden after cleanup, plant shaping, and fresh mulch installation" loading="lazy" decoding="async" /></div>
-            <figcaption>Prepared garden bed + fresh mulch · Austin-area home</figcaption>
+            <div class="photo-frame service-before-after-grid">
+              <figure><img src="assets/projects/front-garden-overgrown-before.jpg" alt="Front garden before cleanup, bed shaping, and fresh mulch" loading="lazy" decoding="async" /><figcaption class="display-type">Before</figcaption></figure>
+              <figure><img src="assets/projects/front-garden-fresh-mulch-after.jpg" alt="Front garden after cleanup, bed shaping, and fresh mulch" loading="lazy" decoding="async" /><figcaption class="display-type">After</figcaption></figure>
+            </div>
+            <figcaption>A front bed reshaped, edged and mulched.</figcaption>
           </figure>
         </article>
 
         <article class="service-detail service-detail-reverse" id="yard-cleanup">
           <div class="service-detail-copy reveal">
-            <p class="service-detail-number display-type">08</p>
-            <p class="kicker">Complete property care</p>
-            <h3 class="display-type">Yard Cleanup</h3>
-            <p>Clear weeds, invasive growth, branches, and accumulated debris so the property is usable again.</p>
+            <p class="service-detail-number" aria-hidden="true">08</p>
+            <h3 class="display-type">Yard cleanup</h3>
+            <p>We clear overgrown areas and haul away the debris so you can use your yard again.</p>
             <ul class="service-scope">
-              <li>Weed removal</li>
-              <li>Poison-ivy removal</li>
+              <li>Weeds and poison ivy</li>
               <li>Overgrowth clearing</li>
-              <li>Branch + yard-debris cleanup</li>
-              <li>Haul-away after every cleanup</li>
+              <li>Branch cleanup</li>
+              <li>Debris haul-away</li>
             </ul>
-            <p class="included-note">Debris haul-away included.</p>
             <a class="service-project-link" href="projects.html?filter=yard-cleanup">View cleanup projects →</a>
           </div>
-          <figure class="service-detail-media service-before-after reveal">
-            <div class="service-before-after-grid">
+          <figure class="service-detail-media reveal">
+            <div class="photo-frame service-before-after-grid">
               <figure><img src="assets/projects/side-yard-overgrowth-before.jpg" alt="Overgrown side yard before property cleanup" loading="lazy" decoding="async" /><figcaption class="display-type">Before</figcaption></figure>
               <figure><img src="assets/projects/side-yard-gravel-path-after.jpg" alt="Side yard after overgrowth clearing, cleanup, and gravel-path installation" loading="lazy" decoding="async" /><figcaption class="display-type">After</figcaption></figure>
             </div>
-            <figcaption>Overgrowth cleared and all job debris hauled away.</figcaption>
+            <figcaption>A cleared side yard with a new gravel path.</figcaption>
           </figure>
         </article>
       </section>
 
-      <section class="projects-invite section-pad" aria-labelledby="projects-invite-title">
-        <div class="projects-invite-copy reveal"><p class="kicker">Real project proof</p><h2 class="display-type" id="projects-invite-title">See the results.</h2><p>Browse clearly labeled before-and-after work from Central Texas properties.</p><a class="button button-accent" href="projects.html">See project work</a></div>
-        <div class="projects-invite-images reveal"><figure><img src="assets/projects/front-garden-overgrown-before.jpg" alt="Front garden before cleanup" loading="lazy" decoding="async" /><figcaption class="display-type">Before</figcaption></figure><figure><img src="assets/projects/front-garden-fresh-mulch-after.jpg" alt="Front garden after cleanup and fresh mulch" loading="lazy" decoding="async" /><figcaption class="display-type">After</figcaption></figure></div>
-      </section>
-
       <section class="process section-pad" id="process" aria-labelledby="process-title">
         <div class="section-heading reveal">
-          <p class="kicker">Simple from the start</p>
           <h2 class="display-type" id="process-title">How it works.</h2>
         </div>
         <ol class="process-list">
           <li class="reveal">
             <span class="display-type">01</span>
-            <div><h3 class="display-type">Tell us about your project</h3><p>Choose the service you need and send 3–5 helpful photos by text.</p></div>
+            <div><h3 class="display-type">Send photos</h3><p>Show us the property and what needs work.</p></div>
           </li>
           <li class="reveal">
             <span class="display-type">02</span>
-            <div><h3 class="display-type">Review the quote</h3><p>We price the agreed work, materials, and property access.</p></div>
+            <div><h3 class="display-type">Review the quote</h3><p>We confirm the scope, materials, access, and price.</p></div>
           </li>
           <li class="reveal">
             <span class="display-type">03</span>
-            <div><h3 class="display-type">Confirm the work</h3><p>We confirm timing, complete the agreed work, and leave the area clean.</p></div>
+            <div><h3 class="display-type">Schedule the work</h3><p>We complete the job and leave the site clean.</p></div>
           </li>
         </ol>
       </section>
 
       <section class="quote" id="quote" aria-labelledby="quote-title">
         <div class="quote-copy reveal">
-          <p class="kicker">Start with a few photos</p>
           <h2 class="display-type" id="quote-title">Tell us what needs work.</h2>
-          <p>Choose a service and add your details. We’ll open a prepared text; attach 3–5 photos, review it, and tap Send.</p>
+          <p>Choose services and add your details. We’ll prepare a text for you to review and send with 3–5 photos.</p>
           <a class="quote-phone display-type" href="tel:+15127920697">512 792 0697</a>
           <p class="quote-email">Prefer email? <a href="mailto:gonzalotreeservices@gmail.com">gonzalotreeservices@gmail.com</a></p>
         </div>
@@ -317,23 +305,23 @@
         <form class="quote-form reveal" data-quote-form novalidate>
           <label>Name<input name="name" type="text" autocomplete="name" required /></label>
           <label>Property ZIP or address<input name="location" type="text" autocomplete="street-address" required /></label>
-          <fieldset class="service-options" aria-required="true" aria-describedby="service-options-help">
+          <fieldset class="service-options" aria-describedby="service-options-help">
             <legend>Services needed</legend>
-            <p id="service-options-help">Select all that apply.</p>
+            <p id="service-options-help">Choose at least one.</p>
             <div class="service-options-grid">
-              <label class="service-option"><input name="service" type="checkbox" value="tree trimming, removal, cleanup, and haul-away" /><span>Tree service</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="hardscape, grading, or drainage work" /><span>Hardscapes</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="patio construction" /><span>Patios</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="deck construction, repair, staining, or sealing" /><span>Decks</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="fence, gate, repair, staining, or sealing work" /><span>Fences</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="new in-ground sprinkler installation" /><span>Sprinkler installation</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="gardens, plant or tree installation, edging, soil, or mulch" /><span>Gardens + planting</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="yard cleanup, overgrowth removal, and haul-away" /><span>Yard cleanup</span></label>
-              <label class="service-option"><input name="service" type="checkbox" value="another service or help deciding" /><span>Other / not sure</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="tree service" /><span>Tree service</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="hardscaping" /><span>Hardscapes</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="patio work" /><span>Patios</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="deck work" /><span>Decks</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="fence work" /><span>Fences</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="sprinkler installation" /><span>Sprinkler installation</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="gardening and planting" /><span>Gardens + planting</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="yard cleanup" /><span>Yard cleanup</span></label>
+              <label class="service-option"><input name="service" type="checkbox" value="other" /><span>Other / not sure</span></label>
             </div>
           </fieldset>
           <label><span>Anything else? <span class="optional-label">Optional</span></span><textarea name="details" rows="4" placeholder="What would you like us to look at?"></textarea></label>
-          <button class="button button-primary" type="submit" data-quote-submit>Open my prepared text</button>
+          <button class="button button-primary" type="submit">Open my prepared text</button>
           <p class="form-note">Nothing sends until you tap Send.</p>
           <p class="form-status" data-form-status role="status" aria-live="polite"></p>
         </form>
@@ -351,6 +339,11 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20260812-6"></script>
+    <nav class="mobile-contact-bar" aria-label="Quick contact" data-mobile-contact-bar>
+      <a class="mobile-contact-primary display-type" href="sms:+15127920697">Text photos</a>
+      <a class="mobile-contact-secondary display-type" href="tel:+15127920697">Call</a>
+    </nav>
+
+    <script src="script.js?v=20260818-9"></script>
   </body>
 </html>

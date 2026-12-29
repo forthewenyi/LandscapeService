@@ -96,6 +96,11 @@ gallery unless the image is safely redacted or the customer approves it.
 - `residential-side-yard-compacted-path-after.jpg`
 - `residential-side-yard-path-river-rock-after.jpg`
 
+## Palm tree trimming
+
+- `palm-fronds-before.jpg` → `palm-fronds-after.jpg` — dry fronds removed below the green crown. The camera angle changed, so show the pair side by side on the homepage and in Tree Service projects.
+- Both web copies exclude the porch number and camera metadata. Keep the originals private.
+
 ## Orientation notes
 
 - Browser orientation is baked into every exported file; none relies on EXIF rotation.
